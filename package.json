@@ -1,0 +1,20 @@
+{
+  "name": "servicenow-automation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop scaffold for ServiceNow Automation.",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "pnpm --filter @servicenow-automation/desktop dev",
+    "build": "pnpm -r --if-present build",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "privacy:scan": "python3 scripts/privacy_scan_tracked.py",
+    "release:windows:rc": "bash scripts/packaging/build-windows-rc.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

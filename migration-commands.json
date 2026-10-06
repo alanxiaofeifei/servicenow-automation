@@ -1,0 +1,58 @@
+{
+  "project": "servicenow-automation",
+  "commands": [
+    {
+      "command": "pnpm install --frozen-lockfile",
+      "evidence_paths": [
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml"
+      ],
+      "kind": "install",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "pnpm dev",
+      "evidence_paths": [
+        "package.json",
+        "apps"
+      ],
+      "kind": "start",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "pnpm test",
+      "evidence_paths": [
+        "package.json",
+        "packages"
+      ],
+      "kind": "test",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "pnpm build",
+      "evidence_paths": [
+        "package.json",
+        "apps"
+      ],
+      "kind": "build",
+      "status": "NOT_RUN",
+      "exit": null
+    },
+    {
+      "command": "pnpm typecheck",
+      "evidence_paths": [
+        "package.json"
+      ],
+      "kind": "test",
+      "status": "NOT_RUN",
+      "exit": null
+    }
+  ],
+  "install_policy": "Electron desktop/TypeScript monorepo; pnpm@9.15.4; pnpm-lock.yaml and pnpm-workspace.yaml.",
+  "data_environment": "Only synthetic demo inputs. No browser auth, HAR, real tickets, employer data or Profile exports. private/.local excluded. Historical branches need parent secret/privacy scan before publication.",
+  "target_status": "TARGET_NOT_TESTED"
+}

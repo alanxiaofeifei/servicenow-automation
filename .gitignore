@@ -1,0 +1,110 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+release/
+out/
+coverage/
+*.tsbuildinfo
+
+# Local runtime data - never commit sessions, cookies, screenshots, logs, DBs
+.local/
+.local*/
+**/.local/
+**/.local*/
+# .local/video-analysis/ — local-only workflow artifacts (gitignored)
+.codegraph/
+.worktrees/
+browser-profiles/
+**/browser-profiles/
+**/servicenow-browser-profiles/
+screenshots/
+**/screenshots/
+logs/
+**/logs/
+drafts/
+private/
+field-test-results/
+field-test-notes/
+*.har
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Browser automation traces and generated artifacts
+playwright-report/
+test-results/
+*.trace.zip
+*.webm
+storage-state*.json
+storageState.json
+*.storageState.json
+*.cookies.json
+*.session.json
+playwright/.auth/
+.auth/
+.local-downloads/
+.local-screenshots/
+.local-traces/
+private/**/*.png
+private/**/*.jpg
+private/**/*.jpeg
+private/**/*.webp
+private/**/*.mp4
+private/**/*.webm
+.local/**/*.png
+.local/**/*.jpg
+.local/**/*.jpeg
+.local/**/*.webp
+.local/**/*.mp4
+.local/**/*.webm
+
+# Secrets / environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+
+# Legacy/private/customer artifacts - must stay out of this rebuild repo
+legacy/
+raw-archive/
+*.exe
+*.dll
+*.pdb
+*.config
+*.deps.json
+*.runtimeconfig.json
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.zip
+*.7z
+*.rar
+
+# Migration: private/runtime material stays outside Git.
+auth.json
+*.db-wal
+*.db-shm
+.venv/
+private
+.local
+profiles/
+
+# Local author/build artifacts excluded from migration.
+apps/desktop/out
+docs/status/logs
